@@ -1,0 +1,48 @@
+@import "tailwindcss";
+/* .card{
+  background-color: aqua;
+  color: #1a1fb4;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.card-icon{
+  width: 50px;
+  height: 50px;
+  stroke: brown;
+}
+.card-list{
+  display: flex;
+  column-gap: 20px;
+ } 
+.on-sale{
+  background-color: rgb(222, 166, 146);
+} */
+ .card-list{
+  display: flex;
+  column-gap: 20px;
+  padding: 40px;
+ } 
+.trafficlight{
+  background-color: rgb(220, 15, 15);
+  color: #f0f2f7;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.red{
+  background-color: red;
+}
+.yellow{
+  background-color: yellow;
+}
+.green{
+  background-color: green;
+}
+.trafficlight-icon{
+  height: 37px;
+  width: 37px;
+
+}
